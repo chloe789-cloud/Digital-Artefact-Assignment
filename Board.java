@@ -2,7 +2,7 @@ public class Board {
     private int column;
     private int row;
 
-    private char [][] grid; // 2D array created
+    private String[][] grid; // 2D array created
 
 
     public Board(int column, int row)
@@ -10,12 +10,12 @@ public class Board {
         this.column = column;
         this.row = row;
 
-        grid = new char [row][column]; // initialised
+        grid = new String [row][column]; // initialised
 
     
         for(int i = 0; i < row; i++){ // loop through rows
             for(int j = 0; j < column; j++){ // loop through columns
-                grid[i][j] = '?'; // print each column
+                grid[i][j] = "?"; // print each column
                 }
             }
         }
@@ -32,11 +32,18 @@ public class Board {
     
         }
 
-        public void ChoosePosition()
+        public void ChoosePosition(String playerName, int rowPosition, int columnPosition)
         {
-            // finish here 
+            if(rowPosition >= 0 && rowPosition < 10 && columnPosition >= 0 && columnPosition <7)
+                grid[rowPosition][columnPosition] = playerName;
+                
         }
+    
+
+
     }
+
+       
 
 
 
