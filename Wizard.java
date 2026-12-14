@@ -1,7 +1,7 @@
 public class Wizard extends Player{
 
-    public  Wizard(String name, int rowPosition, int columnPosition){
-        super(name, rowPosition, columnPosition);
+    public  Wizard(int rowPosition, int columnPosition){
+        super("W", rowPosition, columnPosition, 2);
 
     }
 

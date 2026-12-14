@@ -1,7 +1,7 @@
 public class Pirate extends Player{
 
-    public  Pirate(String name, int rowPosition, int columnPosition){
-        super(name,rowPosition, columnPosition);
+    public  Pirate(int rowPosition, int columnPosition){
+        super("P",rowPosition, columnPosition, 5);
     
 
     }

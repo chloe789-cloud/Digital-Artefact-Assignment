@@ -1,7 +1,7 @@
 public class Explorer extends Player{
 
-    public  Explorer(String name, int rowPosition, int columnPosition){
-        super(name, rowPosition, columnPosition);
+    public  Explorer(int rowPosition, int columnPosition){
+        super("E", rowPosition, columnPosition, 3);
     }
 
     public String toString(){
