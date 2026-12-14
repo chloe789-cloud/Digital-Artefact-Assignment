@@ -62,6 +62,9 @@ public class Main {
             int previousColumn = player.getcolumnPosition();
 
             player.move(movement);
+
+            B.checkCoin(player);
+
             // Mark old positions as explored
             B.ExploredCoordinates(previousRow, previousColumn);
 
@@ -71,5 +74,11 @@ public class Main {
             B.DisplayGrid();
 
         } while (player.getGold() < 10);
+
+        System.out.println("==============================");
+        System.out.println("          GAME OVER!");
+        System.out.println("==============================");
+        System.out.println("Congratulations! You've collected "
+        + player.getGold() + " gold coins!");
     }
 }
