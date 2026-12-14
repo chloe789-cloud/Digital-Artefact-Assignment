@@ -1,3 +1,4 @@
+package main;
 public class Coin {
    private int amount;
    private int row;

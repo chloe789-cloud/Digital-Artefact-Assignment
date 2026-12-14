@@ -1,3 +1,4 @@
+package main;
 public class Explorer extends Player{
 
     public  Explorer(int rowPosition, int columnPosition){

@@ -1,3 +1,4 @@
+package main;
 public class Pirate extends Player{
 
     public  Pirate(int rowPosition, int columnPosition){

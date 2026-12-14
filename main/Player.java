@@ -1,3 +1,4 @@
+package main;
 public class Player {
     private int gold;
     private int rowPosition;

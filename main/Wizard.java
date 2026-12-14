@@ -1,3 +1,4 @@
+package main;
 public class Wizard extends Player{
 
     public  Wizard(int rowPosition, int columnPosition){
