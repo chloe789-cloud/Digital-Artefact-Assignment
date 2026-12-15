@@ -1,12 +1,16 @@
 package main;
+
+// creates player class 
 public class Player {
+
     private int gold;
     private int rowPosition;
     private int columnPosition;
     private String name;
     private int bonus;
 
-    public Player(String name, int rowPosition,int columnPosition, int bonus){
+    // initalises the players parameters 
+    public Player(String name, int rowPosition, int columnPosition, int bonus) {
         this.gold = 0;
         this.rowPosition = rowPosition;
         this.columnPosition = columnPosition;
@@ -14,57 +18,58 @@ public class Player {
         this.bonus = bonus;
     }
 
-    public void collectGold(int amount){
+    // amount of gold coins collected
+    public void collectGold(int amount) {
         gold += amount;
     }
 
-    public int getGold(){
+    // returns total gold collected
+    public int getGold() {
         return gold;
     }
 
+    public int getBonus() {
+        return bonus;
+    }
+
+    // returns the player's name
     public String getName() {
         return name;
     }
 
-    public int getRowPosition(){
+    // returns the player's current row position 
+    public int getRowPosition() {
         return rowPosition;
     }
 
-    public int getcolumnPosition(){
+    // returns the player's current column position 
+    public int getColumnPosition() {
         return columnPosition;
     }
 
-    public String toString(){
+    // returns players beginning game status of their gold and coordinates
+    public String toString() {
         return " you have collected " + gold + " gold coins and are currently in position " + rowPosition + "," + columnPosition;
     }
 
-    public void move(String movement){
+    // moves players position by one square, check the boundary to prevent player from leaving the board
+    // choose movement direction: up, down, left, right
+    public void move(String movement, int row, int column) {
         // Change movement to lower case so only have to check against lower case
         movement = movement.toLowerCase();
 
-        if(movement.equals("up") && rowPosition > 0)
-        {
-            rowPosition -= 1; 
-        }
-
-        else if(movement.equals("down") && rowPosition < 9)
+        if (movement.equals("up") && rowPosition > 0) {
+            rowPosition -= 1;
+        } else if (movement.equals("down") && rowPosition < (row - 1)) // subtract 1 to match index positions of the array
         {
             rowPosition += 1;
-        }
-
-        else if(movement.equals("right") && columnPosition < 6)
+        } else if (movement.equals("right") && columnPosition < (column - 1)) // subtract 1 to match index positions of the array
         {
             columnPosition += 1;
+        } else if (movement.equals("left") && columnPosition > 0) {
+            columnPosition -= 1;
         }
-
-        else if(movement.equals("left") && columnPosition > 0)
-        {
-            columnPosition -= 1; 
-        }
-
-    
-
 
     }
-    
+
 }
